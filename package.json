@@ -1,8 +1,8 @@
 {
   "name": "vscode-menthol-theme",
   "displayName": "Menthol Theme",
-  "description": "Modern and minimalistic color theme with mint accents and warm contrasting colors for focus, optimized for semantic highlighting across major programming languages.",
-  "version": "0.0.4",
+  "description": "A minimalist dark color theme with mint accents and semantic highlighting support for modern code editors.",
+  "version": "0.0.5",
   "publisher": "UltraKostik",
   "icon": "images/marketplace-icon.png",
   "repository": {

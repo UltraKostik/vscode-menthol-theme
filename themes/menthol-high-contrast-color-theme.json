@@ -61,7 +61,7 @@
 		"breadcrumb.foreground": "#A0A0A0",
 		"breadcrumb.focusForeground": "#FFFFFF",
 		"breadcrumb.activeSelectionForeground": "#FFFF00",
-		
+
 		"editor.background": "#000000",
 		"editor.foreground": "#FFFFFF",
 		"activityBar.background": "#000000",
@@ -69,7 +69,7 @@
 		"statusBar.background": "#000000",
 		"titleBar.activeBackground": "#000000",
 		"titleBar.border": "#4DD0E1",
-		
+
 		"activityBarBadge.background": "#FFFF00",
 		"activityBarBadge.foreground": "#000000",
 		"button.background": "#4DD0E1",
@@ -80,12 +80,12 @@
 		"button.secondaryHoverBackground": "#333333",
 		"focusBorder": "#FFFF00",
 		"progressBar.background": "#FFFF00",
-		
+
 		"activityBar.foreground": "#4DD0E1",
 		"sideBarTitle.foreground": "#4DD0E1",
-		"editorLineNumber.foreground": "#7F7F7F",
+		"editorLineNumber.foreground": "#A0A0A0",
 		"editorLineNumber.activeForeground": "#FFFF00",
-		
+
 		"editor.selectionBackground": "#005A5A",
 		"editor.wordHighlightBackground": "#1F1F1F",
 		"editorBracketHighlight.foreground1": "#4DD0E1",
@@ -97,7 +97,7 @@
 		"editor.findMatchBackground": "#FFFF00",
 		"editor.findMatchHighlightBackground": "#FFFF0066",
 		"editor.findRangeHighlightBackground": "#FFFF0033",
-		
+
 		"scrollbarSlider.background": "#333333",
 		"scrollbarSlider.hoverBackground": "#555555",
 		"panel.background": "#000000",
@@ -214,7 +214,9 @@
 		"editor.inlineValuesForeground": "#FFFFFF",
 		"chat.requestBorder": "#4DD0E1",
 		"chat.avatarBackground": "#000000",
-		"chat.avatarForeground": "#4DD0E1"
+		"chat.avatarForeground": "#4DD0E1",
+
+		"errorForeground": "#FF5252"
 	},
 	"semanticTokenColors": {
 		"enabled": true,
@@ -317,6 +319,8 @@
 		"*.deprecated": { "fontStyle": "strikethrough" },
 		"*.abstract": { "fontStyle": "italic" },
 		"*.static": { "fontStyle": "bold" },
+		"*.async": { "foreground": "#80DEEA", "fontStyle": "italic" },
+		"*.defaultLibrary": { "foreground": "#80DEEA", "fontStyle": "italic" },
 		"operator.unsafe": { "foreground": "#FF1744", "fontStyle": "bold" },
 		"method.unsafe": { "foreground": "#FF1744", "fontStyle": "bold" }
 	},
@@ -335,6 +339,14 @@
 			"settings": {
 				"foreground": "#00E676",
 				"fontStyle": "italic"
+			}
+		},
+		{
+			"name": "TODO/FIXME Comments",
+			"scope": ["comment.line.todo", "comment.block.todo", "comment.line.fixme", "comment.block.fixme"],
+			"settings": {
+				"foreground": "#FFFF00",
+				"fontStyle": "bold"
 			}
 		},
 		{
@@ -376,6 +388,14 @@
 			"scope": "keyword.function.go",
 			"settings": {
 				"foreground": "#80DEEA"
+			}
+		},
+		{
+			"name": "Go builtin function",
+			"scope": "support.function.builtin.go",
+			"settings": {
+				"foreground": "#4DD0E1",
+				"fontStyle": "italic"
 			}
 		},
 		{
@@ -673,6 +693,14 @@
 			}
 		},
 		{
+			"name": "Rust attribute",
+			"scope": "meta.attribute.rust",
+			"settings": {
+				"foreground": "#FF80AB",
+				"fontStyle": "italic"
+			}
+		},
+		{
 			"name": "Go package name",
 			"scope": "entity.name.package.go",
 			"settings": {
@@ -726,6 +754,13 @@
 			"scope": "string.quoted.double.toml",
 			"settings": {
 				"foreground": "#69F0AE"
+			}
+		},
+		{
+			"name": "TOML array key",
+			"scope": "support.type.property-name.array.toml",
+			"settings": {
+				"foreground": "#FFD54F"
 			}
 		},
 		{
@@ -809,29 +844,6 @@
 			}
 		},
 		{
-			"name": "Markdown Strong",
-			"scope": ["markup.bold"],
-			"settings": {
-				"foreground": "#FFFF00",
-				"fontStyle": "bold"
-			}
-		},
-		{
-			"name": "Markdown Emphasis",
-			"scope": ["markup.italic"],
-			"settings": {
-				"foreground": "#69F0AE",
-				"fontStyle": "italic"
-			}
-		},
-		{
-			"name": "Markdown Link",
-			"scope": ["string.other.link.title.markdown"],
-			"settings": {
-				"foreground": "#80DEEA"
-			}
-		},
-		{
 			"name": "Markdown Headings (H1-H6)",
 			"scope": [
 				"markup.heading",
@@ -866,6 +878,14 @@
 			"settings": {
 				"foreground": "#69F0AE",
 				"fontStyle": "italic"
+			}
+		},
+		{
+			"name": "Markdown Bold Italic",
+			"scope": "markup.bold.markdown markup.italic.markdown",
+			"settings": {
+				"foreground": "#FF80AB",
+				"fontStyle": "italic bold"
 			}
 		},
 		{
@@ -1141,6 +1161,14 @@
 			}
 		},
 		{
+			"name": "Delete in C++",
+			"scope": "keyword.operator.delete.cpp",
+			"settings": {
+				"foreground": "#FF1744",
+				"fontStyle": "bold"
+			}
+		},
+		{
 			"name": "New in C#",
 			"scope": "keyword.operator.expression.new.cs",
 			"settings": {
@@ -1178,69 +1206,6 @@
 			"settings": {
 				"foreground": "#80DEEA",
 				"fontStyle": "italic"
-			}
-		},
-		{
-			"name": "Markdown Headings",
-			"scope": "markup.heading",
-			"settings": {
-				"foreground": "#FFFF00",
-				"fontStyle": "bold"
-			}
-		},
-		{
-			"name": "Markdown Bold",
-			"scope": "markup.bold.markdown",
-			"settings": {
-				"foreground": "#FFFF00",
-				"fontStyle": "bold"
-			}
-		},
-		{
-			"name": "Markdown Italic",
-			"scope": "markup.italic.markdown",
-			"settings": {
-				"foreground": "#69F0AE",
-				"fontStyle": "italic"
-			}
-		},
-		{
-			"name": "Markdown Bold Italic",
-			"scope": "markup.bold.markdown markup.italic.markdown",
-			"settings": {
-				"foreground": "#FF80AB",
-				"fontStyle": "italic bold"
-			}
-		},
-		{
-			"name": "Markdown Link",
-			"scope": "markup.underline.link.markdown",
-			"settings": {
-				"foreground": "#80DEEA",
-				"fontStyle": "underline"
-			}
-		},
-		{
-			"name": "Markdown Blockquote",
-			"scope": "markup.quote.markdown",
-			"settings": {
-				"foreground": "#18FFFF",
-				"fontStyle": "italic"
-			}
-		},
-		{
-			"name": "Markdown Fenced Code Block",
-			"scope": "markup.fenced_code.block.markdown",
-			"settings": {
-				"foreground": "#FFFFFF",
-				"background": "#1F1F1F"
-			}
-		},
-		{
-			"name": "Markdown List",
-			"scope": "markup.list.markdown",
-			"settings": {
-				"foreground": "#00E676"
 			}
 		},
 		{
